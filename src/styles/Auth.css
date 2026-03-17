@@ -1,0 +1,35 @@
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.first-half{
+  background-color: antiquewhite;
+  width: 50%;
+  height: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.second-half{
+  background-color: aliceblue;
+  width: 50%;
+  height: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-btn {
+  padding: 12px;
+  margin: 4px;
+  cursor: pointer;
+  border: none;
+  border-radius: 15%;
+}

@@ -1,0 +1,14 @@
+
+.create-project-container {
+  margin: 8px;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.create-project-container button{
+  max-width: 240px;
+  cursor: pointer;
+  padding: 8px;
+}

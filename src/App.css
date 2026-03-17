@@ -1,0 +1,30 @@
+
+body {
+  margin: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
+  font-family: "Satoshi";
+  cursor:default;
+  background-color: oklch(26.8% 0.007 34.298);
+  color: white;
+}
+
+button{
+  cursor: pointer;
+}
+
+:root {
+  --animation-duration: 40s;
+}
+
+@keyframes scroll {
+  to {
+    transform: translate(calc(-50% - 0.5rem));
+  }
+}
+
+.animate-scroll {
+  animation: scroll var(--animation-duration) linear infinite;
+}
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
